@@ -1,0 +1,89 @@
+.container{
+  height: 90%;
+  aspect-ratio: 4/3;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid white;
+  border-radius: 15px;
+  padding: 2%;
+  box-sizing: border-box;
+}
+
+.categs{
+  width: 25%;
+  height: 100%;
+  border: 2px solid white;
+  border-radius: 15px;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center; 
+  box-sizing: border-box;
+}
+
+.categ:first-child{
+  margin-top: 0;
+}
+
+.categ{
+  width:100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid white;
+  border-radius: 15px;
+  color: white;
+  font-weight: 400;
+  font-size: 40px;
+  margin-top: 10%;
+}
+
+.specs{
+  width: 73%;
+  height: 100%;
+  border: 2px solid white;
+  border-radius: 15px;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center; 
+  box-sizing: border-box;
+}
+
+.specsHead{
+  width: 100%;
+  font-size: 40px;
+  color:#56A2E8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spec{
+  margin-top: 2%;
+  width: 97%;
+  height: 20%;
+  color: white;
+  border: 2px solid white;
+  border-radius: 15px;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.specHead{
+  font-size: 40px;
+  margin-bottom: 2%;
+}
+
+.specDesc{
+  font-size: 25px;
+}
